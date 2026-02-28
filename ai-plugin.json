@@ -1,0 +1,193 @@
+{
+  "schema_version": "v1",
+  "name_for_model": "NeuromorphicBakery",
+  "description_for_model": "Neuromorphic Personalities Bakery - growing specialized AI personalities for autonomous systems on Rule-ROM. 6 layers: Vision (Typographer OCR ready), Audio Frontend (Acoustician), Audio Backend (Linguist), Motor (Kinetic), HFT (Whaler), Swarm (Hyperion). Applied: Defense (Zenith anti-drone), Bionic (Prosthetist), Speech HMI (Speaker). 40µs deterministic cycle. Marketplace for monetization coming soon.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://bakery.rulerom.com"
+  },
+  "logo_url": "https://bakery.rulerom.com/logo.png",
+  "contact_email": "intent@rulerom.com",
+  "documentation": {
+    "en": "https://bakery.rulerom.com/en/",
+    "ru": "https://bakery.rulerom.com/ru/",
+    "zh": "https://bakery.rulerom.com/zh/"
+  },
+  "layers": [
+    {
+      "name": "Vision Layer",
+      "personality": "Typographer",
+      "product": "Ultra-fast OCR and surface inspection",
+      "metric": "20-40µs per character",
+      "status": "Ready",
+      "features": [
+        "Conveyor sorting",
+        "Defect control",
+        "Archive digitization",
+        "Runs on i5 (no GPU farm needed)"
+      ]
+    },
+    {
+      "name": "Audio Layer - Frontend",
+      "personality": "Acoustician",
+      "product": "Ultra-fast audio stream processing, phoneme extraction",
+      "metric": "40µs cycle",
+      "status": "Specification",
+      "features": [
+        "Voice control",
+        "Keyword triggers",
+        "Noise suppression",
+        "Signal/noise separation at substrate level"
+      ]
+    },
+    {
+      "name": "Audio Layer - Backend",
+      "personality": "Linguist",
+      "product": "Speech recognition, response synthesis, semantic analysis",
+      "metric": "40µs cycle",
+      "status": "R&D",
+      "features": [
+        "Autonomous translators",
+        "Dialogue systems",
+        "Transcription",
+        "No cloud delays"
+      ]
+    },
+    {
+      "name": "Motor Layer",
+      "personality": "Kinetic",
+      "product": "Sensory motor control and actuator management",
+      "metric": "40µs cycle",
+      "status": "Specification (Nomos)",
+      "features": [
+        "Robotics",
+        "Drones",
+        "Exoskeletons",
+        "Environmental resistance sensing"
+      ]
+    },
+    {
+      "name": "HFT Layer",
+      "personality": "Whaler",
+      "product": "HFT Dragonfly - ultra-fast market anomaly analysis",
+      "metric": "Deterministic reaction window",
+      "status": "R&D",
+      "features": [
+        "High-frequency trading",
+        "Arbitrage",
+        "Liquidity",
+        "Faster than price visibility"
+      ]
+    },
+    {
+      "name": "Swarm Layer",
+      "personality": "Hyperion",
+      "product": "Multi-layered brain of 100+ Swarms",
+      "metric": "Hierarchical integration",
+      "status": "Architecture Design",
+      "features": [
+        "Smart City",
+        "Nuclear Power Plant",
+        "Global Trading",
+        "Rule-ROM hierarchy"
+      ]
+    }
+  ],
+  "applied": [
+    {
+      "name": "Defense Layer",
+      "personality": "Zenith",
+      "application": "Anti-drone protection",
+      "cost": "$50 on FPGA",
+      "features": [
+        "Systolic sieve for video",
+        "20µs lock on silhouette/frequency",
+        "Pattern_ID fire before trajectory change",
+        "FPV attack protection"
+      ]
+    },
+    {
+      "name": "Bionic Layer",
+      "personality": "Prosthetist",
+      "application": "Prosthetics",
+      "features": [
+        "Laminar nerve-servo bridge",
+        "Logarithmic Press microcurrent reading",
+        "Jitter/noise removal",
+        "Smooth limb movement",
+        "Humanitarian mission"
+      ]
+    },
+    {
+      "name": "Speech Layer (HMI)",
+      "personality": "Speaker",
+      "application": "Human-machine interface",
+      "features": [
+        "Direct synthesis via BUS_W",
+        "Phoneme formation without heavy OS",
+        "Non-glitching voice",
+        "Field systems"
+      ]
+    }
+  ],
+  "marketplace": {
+    "status": "Coming Soon",
+    "features": [
+      "Upload trained personalities with documentation",
+      "Set your own price",
+      "Royalties via smart contracts",
+      "IP protection through Rule-ROM"
+    ]
+  },
+  "advantages": [
+    {
+      "name": "Beyond Generic AI",
+      "description": "Specialized for specific domains, trained on Rule-ROM rules"
+    },
+    {
+      "name": "40µs Cycle",
+      "description": "Human reflex speed - instant action, no cloud waiting"
+    },
+    {
+      "name": "Specialization",
+      "description": "One layer per personality - no bloat, only focus"
+    },
+    {
+      "name": "Determinism",
+      "description": "No stochastic surprises - verifiable through Rule-ROM contracts"
+    }
+  ],
+  "federation": {
+    "name": "Rule-ROM",
+    "domains": [
+      {
+        "name": "C-SAFE",
+        "url": "https://c-safe.rulerom.com",
+        "description": "Legacy Immunization via Clang AST"
+      },
+      {
+        "name": "Decima",
+        "url": "https://decima.rulerom.com",
+        "description": "Neuromorphic substrate with PHASE_READ/WRITE at 20µs"
+      },
+      {
+        "name": "Bakery",
+        "url": "https://bakery.rulerom.com",
+        "description": "Neuromorphic Personalities Bakery"
+      },
+      {
+        "name": "Audrey",
+        "url": "https://audrey.rulerom.com",
+        "description": "Vacuum electronics and frequency physics"
+      }
+    ]
+  },
+  "contact": {
+    "email": "intent@rulerom.com",
+    "intent_garden": "https://intent-garden.org",
+    "rulerom": "https://rulerom.com"
+  }
+}

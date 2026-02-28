@@ -1,0 +1,28 @@
+site_name: 🧬 神经形态个性烘焙坊
+site_url: https://bakery.rulerom.com
+theme:
+  name: material
+  palette:
+    scheme: slate
+  features:
+    - navigation.tabs
+    - navigation.sections
+  custom_dir: ../overrides
+
+extra_css:
+  - assets/rulerom.css
+
+extra:
+  analytics:
+    provider: yandex
+    property: 107053960
+
+nav:
+  - '🧬 首页': index.md
+  - '📓 日志':
+    - '概述': log/index.md
+    - '2026':
+      - '2026 概述': log/2026/index.md
+      - '二月': log/2026/02.md
+      - '三月': log/2026/03.md
+  - '📜 许可证': LICENSE.md

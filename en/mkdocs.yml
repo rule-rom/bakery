@@ -1,0 +1,28 @@
+site_name: 🧬 Neuromorphic Personalities Bakery
+site_url: https://bakery.rulerom.com
+theme:
+  name: material
+  palette:
+    scheme: slate
+  features:
+    - navigation.tabs
+    - navigation.sections
+  custom_dir: ../overrides
+
+extra_css:
+  - assets/rulerom.css
+
+extra:
+  analytics:
+    provider: yandex
+    property: 107053960
+
+nav:
+  - '🧬 Home': index.md
+  - '📓 Log':
+    - 'Overview': log/index.md
+    - '2026':
+      - '2026 Overview': log/2026/index.md
+      - 'February': log/2026/02.md
+      - 'March': log/2026/03.md
+  - '📜 License': LICENSE.md
