@@ -19,10 +19,6 @@ extra:
 
 nav:
   - '🧬 Главная': index.md
-  - '📓 Log':
-    - 'Обзор': log/index.md
-    - '2026':
-      - '2026 Обзор': log/2026/index.md
-      - 'Февраль': log/2026/02.md
-      - 'Март': log/2026/03.md
   - '📜 Лицензия': LICENSE.md
+  - '💎 Экосистема': ecosystem.md
+

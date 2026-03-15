@@ -19,10 +19,5 @@ extra:
 
 nav:
   - '🧬 Home': index.md
-  - '📓 Log':
-    - 'Overview': log/index.md
-    - '2026':
-      - '2026 Overview': log/2026/index.md
-      - 'February': log/2026/02.md
-      - 'March': log/2026/03.md
+  - '💎 Ecosystem': ecosystem.md
   - '📜 License': LICENSE.md

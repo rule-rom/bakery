@@ -19,10 +19,5 @@ extra:
 
 nav:
   - '🧬 首页': index.md
-  - '📓 日志':
-    - '概述': log/index.md
-    - '2026':
-      - '2026 概述': log/2026/index.md
-      - '二月': log/2026/02.md
-      - '三月': log/2026/03.md
   - '📜 许可证': LICENSE.md
+  - '💎 生态系统': ecosystem.md
